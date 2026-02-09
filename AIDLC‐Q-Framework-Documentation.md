@@ -1,4 +1,4 @@
-
+# AIDLC‐Q Framework Documentation
 ## AI-Driven Development & Quality Lifecycle with Autonomous Quality Engineering
 AIDLC-Q is an AI-native quality engineering framework that integrates generative AI, synthetic data, RAG-based knowledge systems, and autonomous testing into the complete software development lifecycle.
 
