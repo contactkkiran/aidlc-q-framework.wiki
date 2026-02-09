@@ -1,4 +1,3 @@
-# Architecture
 
 ## AIDLC-Q High-Level Architecture
 
