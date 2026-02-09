@@ -1,4 +1,4 @@
-
+# Architecture
 ## AIDLC-Q High-Level Architecture
 
 AIDLC-Q is built using AI, automation, data intelligence, and DevOps integration layers working together to enable autonomous quality engineering.
